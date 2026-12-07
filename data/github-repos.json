@@ -1,7 +1,17 @@
 {
-  "synced_at": "2026-11-13T06:59:41.517Z",
+  "synced_at": "2026-12-07T08:42:19.368Z",
   "username": "Tharindu1222",
   "repos": [
+    {
+      "name": "photography-web-mvp",
+      "description": null,
+      "html_url": "https://github.com/Tharindu1222/photography-web-mvp",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-07T07:08:08Z",
+      "topics": []
+    },
     {
       "name": "Portfolio-web",
       "description": "Full responsive portfolio website  | React Next JS , Tailwind , Motion |",
@@ -113,16 +123,6 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "updated_at": "2025-06-06T05:43:40Z",
-      "topics": []
-    },
-    {
-      "name": "treasure77",
-      "description": null,
-      "html_url": "https://github.com/Tharindu1222/treasure77",
-      "language": "PHP",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2025-01-27T10:15:41Z",
       "topics": []
     }
   ]
